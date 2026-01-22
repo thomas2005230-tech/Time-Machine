@@ -1,0 +1,5 @@
+<input type="time" id="startTijd" value="15:50">
+<input type="number" id="extraMinuten" placeholder="Aantal minuten (bijv. 58)">
+<button onclick="berekenTijd()">Bereken</button>
+
+<p id="resultaat">De nieuwe tijd verschijnt hier.</p>
